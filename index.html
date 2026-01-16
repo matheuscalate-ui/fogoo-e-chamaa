@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sombra & Chama | Hamburgueria</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color:#ff9f1c;
+            --bg-dark:#121212;
+            --bg-card:#1e1e1e;
+            --text-light:#f4f4f4;
+            --text-gray:#b0b0b0;
+        }
+
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;background:var(--bg-dark);color:var(--text-light)}
+        h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase}
+        img{max-width:100%;display:block}
+
+        header{
+            position:fixed;top:0;width:100%;
+            background:#121212f2;
+            padding:20px;z-index:1000
+        }
+
+        .container{max-width:1200px;margin:auto;padding:0 20px}
+        .logo{font-size:1.8rem;font-weight:700}
+        .logo span{color:var(--primary-color)}
+
+        #hero{
+            height:100vh;
+            background:
+              linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),
+              url("images/hamburguer-artesanal.png") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            padding-top:80px
+        }
+
+        .hero-content{max-width:600px}
+        .hero-content h1{font-size:4rem}
+        .hero-content span{color:var(--primary-color)}
+
+        .btn{
+            background:var(--primary-color);
+            color:#000;
+            padding:12px 30px;
+            display:inline-block;
+            margin-top:20px;
+            font-weight:700;
+            text-decoration:none;
+            border-radius:4px
+        }
+
+        section{padding:80px 0}
+
+        .menu-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:30px
+        }
+
+        .menu-card{
+            background:var(--bg-card);
+            border-radius:12px;
+            overflow:hidden
+        }
+
+        .menu-card img{
+            height:200px;
+            width:100%;
+            object-fit:cover
+        }
+
+        .menu-body{padding:20px}
+        .price{color:var(--primary-color);font-weight:700}
+
+        footer{
+            background:#0a0a0a;
+            padding:40px 0;
+            text-align:center;
+            color:#555
+        }
+
+        @media(max-width:768px){
+            .hero-content h1{font-size:2.5rem}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">SOMBRA<span>&</span>CHAMA</div>
+    </div>
+</header>
+
+<section id="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>MAIS QUE UM <span>HAMBÚRGUER</span></h1>
+            <p>Sabor que conquista</p>
+            <a href="#menu" class="btn">Ver Cardápio</a>
+        </div>
+    </div>
+</section>
+
+<section id="menu">
+    <div class="container">
+        <h2>Nosso Cardápio</h2>
+
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/hamburguer-artesanal.png" alt="Hambúrguer">
+                <div class="menu-body">
+                    <h3>Classic Smash</h3>
+                    <p class="price">R$ 28,00</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/hamburguer-artesanal.png" alt="Hambúrguer">
+                <div class="menu-body">
+                    <h3>Inferno</h3>
+                    <p class="price">R$ 32,00</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/hamburguer-artesanal.png" alt="Hambúrguer">
+                <div class="menu-body">
+                    <h3>Double Cheddar</h3>
+                    <p class="price">R$ 35,00</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Sombra & Chama
+</footer>
+
+</body>
+</html>
